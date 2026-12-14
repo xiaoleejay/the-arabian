@@ -1,0 +1,9 @@
+{
+  "name": "the-arabian",
+  "version": "0.1.0",
+  "description": "A polite single-page lookup for NiaDB (MapleStory Classic), with credit.",
+  "private": true,
+  "bin": { "the-arabian": "lookup.js" },
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=20" }
+}
